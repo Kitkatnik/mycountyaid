@@ -22,9 +22,30 @@
     <%= javascript_importmap_tags %>
   </head>
 
-  <body>
-    <main class="container mx-auto mt-28 px-5 flex">
-      <%= yield %>
-    </main>
+  <body class="bg-white text-gray-900">
+    <%= yield %>
+    
+    <footer>
+      <div class="max-w-4xl mx-auto px-4 py-8 text-center">
+        
+        <div class="mb-6 p-4 bg-yellow-50 border border-yellow-200 rounded-lg">
+          <p class="text-sm text-gray-700 font-medium mb-2">
+            ⚠️ Important Disclaimer
+          </p>
+          <p class="text-xs text-gray-600 leading-relaxed">
+            This is <strong>NOT</strong> an official government or county website. This app will <strong>NEVER</strong> ask for private information like Social Security Numbers, banking information, or financial details. Always verify official government resources directly through official county websites.
+          </p>
+        </div>
+        
+        <p class="text-sm text-gray-500">
+          Built by 
+          <a href="https://adhdcoder.com" 
+             class="rainbow-text hover:opacity-80 underline"
+             target="_blank" 
+             rel="noopener noreferrer">ADHD Coder</a>
+           💜
+        </p>
+      </div>
+    </footer>
   </body>
 </html>
