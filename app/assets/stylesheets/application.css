@@ -8,3 +8,7 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+section, div, h1, h2, h3, p, img, span {
+  transition: all 0.3s ease-in-out;
+}
