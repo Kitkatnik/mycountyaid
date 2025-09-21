@@ -22,9 +22,22 @@
     <%= javascript_importmap_tags %>
   </head>
 
-  <body>
-    <main class="container mx-auto mt-28 px-5 flex">
-      <%= yield %>
-    </main>
+  <body class="bg-white text-gray-900">
+    <%= yield %>
+    
+    <footer>
+      <div class="max-w-6xl mx-auto px-4 py-8 text-center
+                  sm:px-6 sm:py-12
+                  lg:px-8 lg:py-16">
+        <p class="text-sm text-gray-500">
+          Built by 
+          <a href="https://adhdcoder.com" 
+             class="text-gray-700 hover:text-gray-900 underline"
+             target="_blank" 
+             rel="noopener noreferrer">ADHD Coder</a>
+           💜
+        </p>
+      </div>
+    </footer>
   </body>
 </html>
