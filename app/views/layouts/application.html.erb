@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html class="scroll-smooth">
   <head>
     <title><%= content_for(:title) || "Mycountyaid" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -25,32 +25,26 @@
   </head>
 
   <body class="bg-gradient-to-b from-blue-50 to-white text-gray-900 min-h-screen">
-    <nav class="bg-white shadow-sm border-b border-gray-200">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex justify-between items-center h-16">
-          <div class="flex-shrink-0">
-            <%= link_to root_path, class: "text-2xl font-bold text-blue-600 hover:text-blue-700 transition-colors" do %>
-              MyCountyAid
-            <% end %>
-          </div>
-          
-          <div class="flex items-center space-x-4">
-            <% if user_signed_in? %>
-              <%= link_to "Logout", 
-                  destroy_user_session_path, 
-                  data: { "turbo-method": :delete },
-                  class: "bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors" %>
-            <% end %>
-            <% if $posthog.is_feature_enabled("public-access", "id_not_used") %>
-              <%= link_to "Login", 
-                  new_user_session_path,
-                  class: "text-blue-600 hover:text-blue-700 px-4 py-2 text-sm font-medium transition-colors" %>
-              <%= link_to "Sign Up", 
-                  new_user_registration_path,
-                  class: "bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors" %>
-            <% end %>
-          </div>
-        </div>
+    <nav class="bg-white shadow-sm border-b border-gray-200 w-full px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+      <%= link_to root_path, class: "flex items-center text-blue-600 hover:text-blue-700 transition-colors" do %>
+        <img src="/logo.png" alt="MyCountyAid" class="h-8 w-8 sm:h-10 sm:w-10 max-w-none">
+      <% end %>
+      
+      <div class="flex items-center space-x-4">
+        <% if user_signed_in? %>
+          <%= link_to "Logout", 
+              destroy_user_session_path, 
+              data: { "turbo-method": :delete },
+              class: "bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors" %>
+        <% end %>
+        <% if $posthog.is_feature_enabled("public-access", "id_not_used") %>
+          <%= link_to "Login", 
+              new_user_session_path,
+              class: "text-blue-600 hover:text-blue-700 px-4 py-2 text-sm font-medium transition-colors" %>
+          <%= link_to "Sign Up", 
+              new_user_registration_path,
+              class: "bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors" %>
+        <% end %>
       </div>
     </nav>
 
