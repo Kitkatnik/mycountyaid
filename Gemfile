@@ -69,3 +69,4 @@ end
 
 gem "devise", "~> 4.9"
 gem "postmark-rails"
+gem "posthog-ruby"
