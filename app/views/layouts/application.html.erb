@@ -20,6 +20,8 @@
     <%# Includes all stylesheet files in app/assets/stylesheets %>
     <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
+    <%= render "layouts/posthog" %>
+
   </head>
 
   <body class="bg-gradient-to-b from-blue-50 to-white text-gray-900 min-h-screen">
