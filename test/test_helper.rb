@@ -11,10 +11,5 @@ module ActiveSupport
     fixtures :all
 
     # Add more helper methods to be used by all tests here...
-
-    # TODO Remove when Devise fixes https://github.com/heartcombo/devise/issues/5705
-    setup do
-      Rails.application.reload_routes_unless_loaded
-    end
   end
 end

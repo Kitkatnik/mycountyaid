@@ -226,8 +226,6 @@ GEM
     pg (1.6.2-x86_64-darwin)
     pg (1.6.2-x86_64-linux)
     pg (1.6.2-x86_64-linux-musl)
-    posthog-ruby (3.2.0)
-      concurrent-ruby (~> 1)
     postmark (1.25.1)
       json
     postmark-rails (0.22.1)
@@ -428,7 +426,6 @@ DEPENDENCIES
   letter_opener
   mission_control-jobs
   pg (~> 1.1)
-  posthog-ruby
   postmark-rails
   propshaft
   puma (>= 5.0)
